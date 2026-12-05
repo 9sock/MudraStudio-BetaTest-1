@@ -28,10 +28,7 @@ struct MudraEvent
 {
     enum class Type
     {
-        Tap,
-        LinkStatus,
-        BandStatus,
-        Notice
+        Tap,LinkStatus,BandStatus,Notice
     };
 
     Type type;
