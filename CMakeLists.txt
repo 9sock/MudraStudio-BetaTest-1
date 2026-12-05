@@ -3,7 +3,6 @@ project(mudra_reflex LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-
 find_package(Boost REQUIRED COMPONENTS system)
 find_package(nlohmann_json CONFIG REQUIRED)
 find_package(SFML 3 REQUIRED COMPONENTS Graphics Window System)
