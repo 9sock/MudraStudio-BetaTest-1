@@ -1,0 +1,3 @@
+/Users/monnochikei/Desktop/Programming/CPP/MudraSDK_Basic_6_2/build/CMakeFiles/mudra_reflex.dir
+/Users/monnochikei/Desktop/Programming/CPP/MudraSDK_Basic_6_2/build/CMakeFiles/edit_cache.dir
+/Users/monnochikei/Desktop/Programming/CPP/MudraSDK_Basic_6_2/build/CMakeFiles/rebuild_cache.dir
