@@ -1,9 +1,7 @@
 #include <SFML/Graphics.hpp>
-
 #include <boost/asio.hpp>
 #include <boost/beast.hpp>
 #include <nlohmann/json.hpp>
-
 #include <algorithm>
 #include <array>
 #include <chrono>
